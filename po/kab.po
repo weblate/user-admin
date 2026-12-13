@@ -1,29 +1,31 @@
 # SOME DESCRIPTIVE TITLE.
 # Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
 # This file is distributed under the same license as the mate-user-admin package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-# 
-# Translators:
 # Slimane Selyan AMIRI <selyan.kab@protonmail.com>, 2020
-# 
-#, fuzzy
+# ButterflyOfFire <butterflyoffire@users.noreply.translate.fedoraproject.org>, 2026.
+#
+# Translators:
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: mate-user-admin\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2021-04-02 15:19+0800\n"
-"PO-Revision-Date: 2019-05-07 07:46+0000\n"
-"Last-Translator: Slimane Selyan AMIRI <selyan.kab@protonmail.com>, 2020\n"
-"Language-Team: Kabyle (https://www.transifex.com/mate/teams/13566/kab/)\n"
+"PO-Revision-Date: 2026-12-03 13:18+0000\n"
+"Last-Translator: ButterflyOfFire "
+"<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
+"Language-Team: Kabyle <https://translate.fedoraproject.org/projects/mate-"
+"desktop/applications/user-admin/kab/>\n"
+"Language: kab\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: kab\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: data/org.mate.user.admin.policy.in:11
 msgid "Manage user accounts"
-msgstr ""
+msgstr "Sefrek imiḍanen n iseqdacen"
 
 #: data/org.mate.user.admin.policy.in:12
 msgid "Authentication is required to change user data"
@@ -31,7 +33,7 @@ msgstr ""
 
 #: data/mate-user-admin.appdata.xml.in:6
 msgid "MATE Manager"
-msgstr ""
+msgstr "Asefrak n MATE"
 
 #: data/mate-user-admin.appdata.xml.in:7
 msgid "Managing Linux Local Users and Groups"
@@ -77,7 +79,7 @@ msgstr ""
 #: src/user-admin.c:154 src/user-admin.c:184 src/user-admin.c:192
 #: src/user-window.c:280
 msgid "Remove User"
-msgstr ""
+msgstr "Kkes aseqdac"
 
 #: src/user-admin.c:185
 msgid "You cannot delete your own account."
@@ -85,12 +87,12 @@ msgstr ""
 
 #: src/user-admin.c:193
 msgid "user is still logged in"
-msgstr ""
+msgstr "aseqdac mazal-it d uqqin"
 
 #: src/user-admin.c:197
 #, c-format
 msgid "Remove '%s' user"
-msgstr ""
+msgstr "Kkes aseqdac '%s'"
 
 #: src/user-admin.c:199
 msgid "Whether to remove the user's home directory"
@@ -120,19 +122,19 @@ msgstr ""
 
 #: src/user-admin.c:485
 msgid "Creating User"
-msgstr ""
+msgstr "Asnulfu n useqdac"
 
 #: src/user-admin.c:570
 msgid "User Name"
-msgstr ""
+msgstr "Isem n useqdac"
 
 #: src/user-admin.c:583
 msgid "Full Name"
-msgstr ""
+msgstr "Isem anguz"
 
 #: src/user-admin.c:591 src/user-base.c:239
 msgid "Account Type"
-msgstr ""
+msgstr "Anaw n umiḍan"
 
 #. drop-down select boxes
 #: src/user-admin.c:594 src/user-base.c:243
@@ -141,7 +143,7 @@ msgstr ""
 
 #: src/user-admin.c:594 src/user-base.c:243
 msgid "Administrators"
-msgstr ""
+msgstr "Inedbalen"
 
 #: src/user-admin.c:606
 msgid "The passwords entered twice are different"
@@ -154,7 +156,7 @@ msgstr ""
 #: src/user-admin.c:752 src/user-admin.c:772 src/user-base.c:264
 #: src/user-password.c:271
 msgid "Password"
-msgstr ""
+msgstr "Awal n uɛeddi"
 
 #. 新建两个单选按钮
 #: src/user-admin.c:756 src/user-info.c:51 src/user-password.c:199
@@ -164,26 +166,26 @@ msgstr ""
 
 #: src/user-admin.c:764
 msgid "Now set the password"
-msgstr ""
+msgstr "Tura, awi-d awal n uɛeddi"
 
 #: src/user-admin.c:785 src/user-password.c:302
 msgid "generation password"
-msgstr ""
+msgstr "Sarew-d awal n uɛeddi"
 
 #: src/user-admin.c:797 src/user-admin.c:924 src/user-group-window.c:665
 #: src/user-password.c:257 src/user-password.c:316
 msgid "Confirm"
-msgstr ""
+msgstr "Sentem"
 
 #: src/user-admin.c:919 src/user-group-window.c:588
 #: src/user-group-window.c:654 src/user-group-window.c:712
 #: src/user-password.c:252 src/user-window.c:283
 msgid "Close"
-msgstr ""
+msgstr "Mdel"
 
 #: src/user-admin.c:931
 msgid "Create New User"
-msgstr ""
+msgstr "Snulfu-d aseqdac amaynut"
 
 #: src/user-avatar.c:120 src/user-avatar.c:131
 msgid "Create Crop File"
@@ -200,7 +202,7 @@ msgstr "_Sefsex"
 #: src/user-avatar.c:179 src/user-group-window.c:578
 #: src/user-group-window.c:643
 msgid "Select"
-msgstr ""
+msgstr "Fren"
 
 #: src/user-avatar.c:226
 msgid "Load Local Picture"
@@ -216,7 +218,7 @@ msgstr "_Ldi"
 
 #: src/user-avatar.c:323
 msgid "Local Picture"
-msgstr ""
+msgstr "Tugna tadigant"
 
 #: src/user-avatar.c:489
 msgid "Avatar list"
@@ -232,19 +234,19 @@ msgstr ""
 
 #: src/user-base.c:252
 msgid "Language"
-msgstr ""
+msgstr "Llengua"
 
 #: src/user-base.c:276
 msgid "Automatic logon"
-msgstr ""
+msgstr "Tuqqna tawurmant"
 
 #: src/user-base.c:288
 msgid "Login time"
-msgstr ""
+msgstr "Azemz n tuqqna"
 
 #: src/user-base.c:300
 msgid "Group Manage"
-msgstr ""
+msgstr "Asefrek n yigrawen"
 
 #: src/user-base.c:303
 msgid "Setting Groups"
@@ -282,7 +284,7 @@ msgstr ""
 
 #: src/user-group-window.c:185
 msgid "Create New Group"
-msgstr ""
+msgstr "Snulfu-d agraw amaynut"
 
 #: src/user-group-window.c:192
 msgid "Create New Group Faild"
@@ -290,7 +292,7 @@ msgstr ""
 
 #: src/user-group-window.c:229 src/user-group-window.c:241
 msgid "Remove Group"
-msgstr ""
+msgstr "Kkes agraw"
 
 #: src/user-group-window.c:230
 msgid "Whether to remove the selected group"
@@ -322,7 +324,7 @@ msgstr ""
 
 #: src/user-group-window.c:583 src/user-group-window.c:707
 msgid "Group Name"
-msgstr ""
+msgstr "Isem n ugraw"
 
 #: src/user-group-window.c:584
 msgid "Group ID"
@@ -330,7 +332,7 @@ msgstr ""
 
 #: src/user-group-window.c:620
 msgid "New Group Name"
-msgstr ""
+msgstr "Isem n ugraw amaynut"
 
 #: src/user-group-window.c:631
 msgid "Please select the user to add to the new group"
@@ -338,7 +340,7 @@ msgstr ""
 
 #: src/user-group-window.c:648
 msgid "Username"
-msgstr ""
+msgstr "Isem n useqdac"
 
 #: src/user-group-window.c:649
 msgid "User ID"
@@ -350,7 +352,7 @@ msgstr "Supprimer"
 
 #: src/user-group-window.c:708
 msgid "Group id"
-msgstr ""
+msgstr "Asulay ID n ugraw"
 
 #: src/user-group-window.c:793
 msgid "Create User Group"
@@ -364,11 +366,11 @@ msgstr ""
 
 #: src/user-group-window.c:886
 msgid "Switch Groups"
-msgstr ""
+msgstr "Fren igrawen"
 
 #: src/user-group-window.c:890
 msgid "Create Groups"
-msgstr ""
+msgstr "Asnulfu n yigrawen"
 
 #: src/user-group-window.c:894
 msgid "Remove Groups"
@@ -377,35 +379,35 @@ msgstr ""
 #: src/user-group-window.c:905 src/user-language.c:739
 #, c-format
 msgid "Current User - %s"
-msgstr ""
+msgstr "Aseqdac amiran - %s"
 
 #: src/user-history.c:40
 msgid "This Week"
-msgstr ""
+msgstr "Ddurt-a"
 
 #: src/user-history.c:44
 msgid "Last Week"
-msgstr ""
+msgstr "Ddurt yezrin"
 
 #: src/user-history.c:146
 msgid "Today"
-msgstr ""
+msgstr "Ass-a"
 
 #: src/user-history.c:150
 msgid "Yesterday"
-msgstr ""
+msgstr "Iḍelli"
 
 #: src/user-history.c:156
 msgid "%b %e"
-msgstr ""
+msgstr "%b %e"
 
 #: src/user-history.c:160
 msgid "%b %e, %Y"
-msgstr ""
+msgstr "%b %e, %Y"
 
 #: src/user-history.c:243
 msgid "Session Ended"
-msgstr ""
+msgstr "Tfukk tɣimit"
 
 #: src/user-history.c:250
 msgid "Session Started"
@@ -414,7 +416,7 @@ msgstr ""
 #: src/user-history.c:288
 #, c-format
 msgid "%s — Account Activity"
-msgstr ""
+msgstr "%s — Armud n umiḍan"
 
 #: src/user-history.c:397
 msgid "previous"
@@ -438,7 +440,7 @@ msgstr ""
 
 #: src/user-language.c:195
 msgid "More…"
-msgstr ""
+msgstr "Ugar…"
 
 #: src/user-language.c:225
 msgid "No languages found"
@@ -450,7 +452,7 @@ msgstr "Annuler"
 
 #: src/user-language.c:672
 msgid "Done"
-msgstr ""
+msgstr "Immed"
 
 #: src/user-password.c:131
 msgid "The passwords do not match."
@@ -462,7 +464,7 @@ msgstr ""
 
 #: src/user-password.c:292
 msgid "User Password"
-msgstr ""
+msgstr "Awal n uɛeddi n useqdac"
 
 #: src/user-share.c:170
 msgid "_Return"
@@ -470,7 +472,7 @@ msgstr ""
 
 #: src/user-share.c:190
 msgid "Message"
-msgstr ""
+msgstr "Izen"
 
 #: src/user-share.c:299
 msgid "The new password needs to be different from the old one"
@@ -548,8 +550,8 @@ msgstr ""
 
 #: src/user-window.c:277
 msgid "Add User"
-msgstr ""
+msgstr "Rnu aseqdac"
 
 #: src/user-window.c:427
 msgid "Mate User Manager"
-msgstr ""
+msgstr "Asefrak n iseqdacen n MATE"
